@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/48SequenceTable` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppSequenceTable`](https://github.com/YuZhangWang/CppSequenceTable) |
-| 配套博客 | [Sequence Table](https://yuzhang.wang/project-cpp-sequence-table/) |
+| 配套博客 | [Sequence Table](https://yuzhang.wang/234-cpp-sequence-table/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ public:
 
 ## 相关文章
 
-- 博客文章：[Sequence Table](https://yuzhang.wang/project-cpp-sequence-table/)
+- 博客文章：[Sequence Table](https://yuzhang.wang/234-cpp-sequence-table/)
 - GitHub 仓库：[CppSequenceTable](https://github.com/YuZhangWang/CppSequenceTable)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
